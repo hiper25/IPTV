@@ -25,74 +25,6 @@
   <display-name>澳視澳門</display-name>
   <display-name>91</display-name>
 </channel>
-<programme start="20261211000500 +0800" stop="20261211133000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
-  <title lang="chi">RTPi Live</title>
-  <title lang="eng">RTPi Directo</title>
-</programme>
-<programme start="20261211133000 +0800" stop="20261211143000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
-  <title lang="chi">News (RTPi) Delayed Broadcast</title>
-  <title lang="eng">Telejornal RTPi (Diferido)</title>
-</programme>
-<programme start="20261211143000 +0800" stop="20261211153000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
-  <title lang="chi">RTPi Live</title>
-  <title lang="eng">RTPi Directo</title>
-</programme>
-<programme start="20261211153000 +0800" stop="20261211161000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
-  <title lang="chi">A Minha Geração</title>
-  <title lang="eng">A Minha Geração</title>
-</programme>
-<programme start="20261211161000 +0800" stop="20261211163500 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
-  <title lang="chi">Growing Up with Tiantian S1 - S4</title>
-  <title lang="eng">Crescendo Com TianTian T1 - T4</title>
-</programme>
-<programme start="20261211163500 +0800" stop="20261211170000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
-  <title lang="chi">The Smurfs</title>
-  <title lang="eng">Os Smurfs</title>
-</programme>
-<programme start="20261211170000 +0800" stop="20261211172500 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
-  <title lang="chi">Nutriventures</title>
-  <title lang="eng">Nutri Ventures - Em busca dos 7 Reinos</title>
-</programme>
-<programme start="20261211172500 +0800" stop="20261211175000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
-  <title lang="chi">Legend Quest</title>
-  <title lang="eng">Legend Quest</title>
-</programme>
-<programme start="20261211175000 +0800" stop="20261211184000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
-  <title lang="chi">Crazy About You (Repeated)</title>
-  <title lang="eng">Mania de Você (Repetição)</title>
-</programme>
-<programme start="20261211184000 +0800" stop="20261211191500 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
-  <title lang="chi">Solteira e Boa Rapariga</title>
-  <title lang="eng">Solteira e Boa Rapariga</title>
-</programme>
-<programme start="20261211191500 +0800" stop="20261211200000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
-  <title lang="chi">A Fazenda</title>
-  <title lang="eng">A Fazenda</title>
-</programme>
-<programme start="20261211200000 +0800" stop="20261211205000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
-  <title lang="chi">Main News, Financial &amp; Weather Report</title>
-  <title lang="eng">Telejornal</title>
-</programme>
-<programme start="20261211205000 +0800" stop="20261211212000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
-  <title lang="chi">China 360°</title>
-  <title lang="eng">China 360°</title>
-</programme>
-<programme start="20261211212000 +0800" stop="20261211214500 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
-  <title lang="chi">Nameless Love</title>
-  <title lang="eng">Amor Anónimo</title>
-</programme>
-<programme start="20261211214500 +0800" stop="20261211223500 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
-  <title lang="chi">Crazy About You</title>
-  <title lang="eng">Mania de Você</title>
-</programme>
-<programme start="20261211223500 +0800" stop="20261211231000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
-  <title lang="chi">TDM News</title>
-  <title lang="eng">TDM News</title>
-</programme>
-<programme start="20261211231000 +0800" stop="20261211235500 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
-  <title lang="chi">Ninguém Como Tu S2</title>
-  <title lang="eng">Ninguém Como Tu T2</title>
-</programme>
 <programme start="20261211235500 +0800" stop="20261212133000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
   <title lang="chi">RTPi Live</title>
   <title lang="eng">RTPi Directo</title>
@@ -301,13 +233,13 @@
   <title lang="chi">Solteira e Boa Rapariga - Finale</title>
   <title lang="eng">Solteira e Boa Rapariga - Fim</title>
 </programme>
-<programme start="20261214181500 +0800" stop="20261214184000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
+<programme start="20261214181500 +0800" stop="20261214184500 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
   <title lang="chi">Passado em Foco: A Cultura da Cidade - Música Cantonense em Macau</title>
   <title lang="eng">Passado em Foco: A Cultura da Cidade - Música Cantonense em Macau</title>
 </programme>
 <programme start="20261214184500 +0800" stop="20261214191500 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
-  <title lang="chi">TDM Entrevista com Alfredo Cunha - Fotógrafo</title>
-  <title lang="eng">TDM Entrevista com Alfredo Cunha - Fotógrafo</title>
+  <title lang="chi">TDM Entrevista com Alfredo Cunha - Fotógrafo (Repeated)</title>
+  <title lang="eng">TDM Entrevista com Alfredo Cunha - Fotógrafo (Repetição)</title>
 </programme>
 <programme start="20261214191500 +0800" stop="20261214200000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
   <title lang="chi">A Fazenda</title>
@@ -537,201 +469,73 @@
   <title lang="chi">RTPi Live</title>
   <title lang="eng">RTPi Directo</title>
 </programme>
-<programme start="20261211020000 +0800" stop="20261211070000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">收台</title>
-  <title lang="eng">Close</title>
+<programme start="20261218133000 +0800" stop="20261218143000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
+  <title lang="chi">News (RTPi) Delayed Broadcast</title>
+  <title lang="eng">Telejornal RTPi (Diferido)</title>
 </programme>
-<programme start="20261211070000 +0800" stop="20261211080000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">早晨新聞</title>
-  <title lang="eng">TDM Morning News</title>
+<programme start="20261218143000 +0800" stop="20261218153000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
+  <title lang="chi">RTPi Live</title>
+  <title lang="eng">RTPi Directo</title>
 </programme>
-<programme start="20261211080000 +0800" stop="20261211090000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">澳門早晨</title>
-  <title lang="eng">Good Morning Macau</title>
+<programme start="20261218153000 +0800" stop="20261218161000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
+  <title lang="chi">A Minha Geração</title>
+  <title lang="eng">A Minha Geração</title>
 </programme>
-<programme start="20261211090000 +0800" stop="20261211093000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">重播早晨新聞</title>
-  <title lang="eng">TDM Morning News (Repeat)</title>
+<programme start="20261218161000 +0800" stop="20261218162500 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
+  <title lang="chi">Growing Up with Tiantian S1 - S4</title>
+  <title lang="eng">Crescendo Com TianTian T1 - T4</title>
 </programme>
-<programme start="20261211093000 +0800" stop="20261211100000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">灣區全媒睇</title>
-  <title lang="eng">All About the Greater Bay Area</title>
+<programme start="20261218162500 +0800" stop="20261218170000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
+  <title lang="chi">The Smurfs</title>
+  <title lang="eng">Os Smurfs</title>
 </programme>
-<programme start="20261211100000 +0800" stop="20261211103000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
+<programme start="20261218170000 +0800" stop="20261218172000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
+  <title lang="chi">Briko</title>
+  <title lang="eng">Briko</title>
 </programme>
-<programme start="20261211103000 +0800" stop="20261211110000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
+<programme start="20261218172000 +0800" stop="20261218174000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
+  <title lang="chi">Kody Kapow</title>
+  <title lang="eng">Kody Kapow</title>
 </programme>
-<programme start="20261211110000 +0800" stop="20261211111200 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
+<programme start="20261218174000 +0800" stop="20261218183000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
+  <title lang="chi">Crazy About You (Repeated)</title>
+  <title lang="eng">Mania de Você (Repetição)</title>
 </programme>
-<programme start="20261211111200 +0800" stop="20261211112000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">橫琴攻略</title>
-  <title lang="eng">Hengqin Explorer</title>
+<programme start="20261218183000 +0800" stop="20261218191500 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
+  <title lang="chi">Parenthood S3</title>
+  <title lang="eng">Parenthood: Uma História de Família T3</title>
 </programme>
-<programme start="20261211112000 +0800" stop="20261211120000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">重播風火台</title>
-  <title lang="eng">Wind and Fire (Repeat)</title>
+<programme start="20261218191500 +0800" stop="20261218200000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
+  <title lang="chi">A Fazenda</title>
+  <title lang="eng">A Fazenda</title>
 </programme>
-<programme start="20261211120000 +0800" stop="20261211122000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
+<programme start="20261218200000 +0800" stop="20261218205000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
+  <title lang="chi">Main News, Financial &amp; Weather Report</title>
+  <title lang="eng">Telejornal</title>
 </programme>
-<programme start="20261211122000 +0800" stop="20261211122700 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">橫琴攻略</title>
-  <title lang="eng">Hengqin Explorer</title>
+<programme start="20261218205000 +0800" stop="20261218212000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
+  <title lang="chi">China 360°</title>
+  <title lang="eng">China 360°</title>
 </programme>
-<programme start="20261211122700 +0800" stop="20261211123000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">街市情報</title>
-  <title lang="eng">Food Price Update</title>
+<programme start="20261218212000 +0800" stop="20261218214500 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
+  <title lang="chi">Nameless Love - Finale</title>
+  <title lang="eng">Amor Anónimo - Fim</title>
 </programme>
-<programme start="20261211123000 +0800" stop="20261211125000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
+<programme start="20261218214500 +0800" stop="20261218223500 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
+  <title lang="chi">Crazy About You</title>
+  <title lang="eng">Mania de Você</title>
 </programme>
-<programme start="20261211125000 +0800" stop="20261211130000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">四川非遺100（第三季）</title>
-  <title lang="eng">Sichuan Intangible Cultural Heritage (S3)</title>
-</programme>
-<programme start="20261211130000 +0800" stop="20261211131700 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
-</programme>
-<programme start="20261211131700 +0800" stop="20261211132400 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">橫琴攻略</title>
-  <title lang="eng">Hengqin Explorer</title>
-</programme>
-<programme start="20261211132400 +0800" stop="20261211133000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">午間天氣報告</title>
-  <title lang="eng">Noon Weather Report</title>
-</programme>
-<programme start="20261211133000 +0800" stop="20261211140000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">午間新聞</title>
-  <title lang="eng">Noon News</title>
-</programme>
-<programme start="20261211140000 +0800" stop="20261211150000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">每日財經</title>
-  <title lang="eng">Financial Daily</title>
-</programme>
-<programme start="20261211150000 +0800" stop="20261211152500 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
-</programme>
-<programme start="20261211152500 +0800" stop="20261211153000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">街市情報</title>
-  <title lang="eng">Food Price Update</title>
-</programme>
-<programme start="20261211153000 +0800" stop="20261211155700 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
-</programme>
-<programme start="20261211155700 +0800" stop="20261211160000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">健康天天問</title>
-  <title lang="eng">Healthy Q&amp;A</title>
-</programme>
-<programme start="20261211160000 +0800" stop="20261211163000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
-</programme>
-<programme start="20261211163000 +0800" stop="20261211170000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
-</programme>
-<programme start="20261211170000 +0800" stop="20261211173000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
-</programme>
-<programme start="20261211173000 +0800" stop="20261211175000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
-</programme>
-<programme start="20261211175000 +0800" stop="20261211180000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">橫琴攻略</title>
-  <title lang="eng">Hengqin Explorer</title>
-</programme>
-<programme start="20261211180000 +0800" stop="20261211180500 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
-</programme>
-<programme start="20261211180500 +0800" stop="20261211180700 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">TDM 新視點</title>
-  <title lang="eng">TDM Focus</title>
-</programme>
-<programme start="20261211180700 +0800" stop="20261211183200 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">澳門早晨精華錄</title>
-  <title lang="eng">Repeat of Good Morning Macau</title>
-</programme>
-<programme start="20261211183200 +0800" stop="20261211190000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">灣區全媒睇</title>
-  <title lang="eng">All About the Greater Bay Area</title>
-</programme>
-<programme start="20261211190000 +0800" stop="20261211195500 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">澳視新聞</title>
+<programme start="20261218223500 +0800" stop="20261218231000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
+  <title lang="chi">TDM News</title>
   <title lang="eng">TDM News</title>
 </programme>
-<programme start="20261211195500 +0800" stop="20261211195800 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">天氣報告</title>
-  <title lang="eng">Weather Report</title>
+<programme start="20261218231000 +0800" stop="20261219001000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
+  <title lang="chi">Ninguém Como Tu S2</title>
+  <title lang="eng">Ninguém Como Tu T2</title>
 </programme>
-<programme start="20261211195800 +0800" stop="20261211200000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">TDM 新視點</title>
-  <title lang="eng">TDM Focus</title>
-</programme>
-<programme start="20261211200000 +0800" stop="20261211205700 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">錄播澳視新聞</title>
-  <title lang="eng">TDM News (Taped)</title>
-</programme>
-<programme start="20261211205700 +0800" stop="20261211210000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">健康天天問</title>
-  <title lang="eng">Healthy Q&amp;A</title>
-</programme>
-<programme start="20261211210000 +0800" stop="20261211220000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">錄播澳視新聞</title>
-  <title lang="eng">TDM News (Taped)</title>
-</programme>
-<programme start="20261211220000 +0800" stop="20261211223000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">普通話新聞</title>
-  <title lang="eng">Pu-Tong-Hua News</title>
-</programme>
-<programme start="20261211223000 +0800" stop="20261211230500 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">十點半澳視縱橫：澳視新聞檔案</title>
-  <title lang="eng">Macau News File</title>
-</programme>
-<programme start="20261211230500 +0800" stop="20261211231500 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">育才成長 築新未來： 青年事務所</title>
-  <title lang="eng">Empowering Youth Shaping Tomorrow</title>
-</programme>
-<programme start="20261211231500 +0800" stop="20261211235000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">晚間新聞</title>
-  <title lang="eng">TDM Late News</title>
-</programme>
-<programme start="20261211235000 +0800" stop="20261212000500 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">體育新聞</title>
-  <title lang="eng">Sport News</title>
-</programme>
-<programme start="20261212000500 +0800" stop="20261212003500 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">中國城市報道</title>
-  <title lang="eng">City Report of China</title>
-</programme>
-<programme start="20261212003500 +0800" stop="20261212004500 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">澳門早晨精華篇</title>
-  <title lang="eng">Good Morning Macau : Highlights</title>
-</programme>
-<programme start="20261212004500 +0800" stop="20261212011500 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">錄播普通話新聞</title>
-  <title lang="eng">Pu-Tong-Hua News (Taped)</title>
-</programme>
-<programme start="20261212011500 +0800" stop="20261212015000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">錄播晚間新聞</title>
-  <title lang="eng">TDMLateNews(Taped)</title>
-</programme>
-<programme start="20261212015000 +0800" stop="20261212020000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">重播體育新聞</title>
-  <title lang="eng">Sport News (Repeat)</title>
+<programme start="20261219001000 +0800" stop="20261219133000 +0800" channel="f337b74a9a43cbdebb39ff37f2b1641b">
+  <title lang="chi">RTPi Live</title>
+  <title lang="eng">RTPi Directo</title>
 </programme>
 <programme start="20261212020000 +0800" stop="20261212070000 +0800" channel="9177e4866643873ebf4998de0c56431a">
   <title lang="chi">收台</title>
@@ -1397,9 +1201,13 @@
   <title lang="chi">重播風火台</title>
   <title lang="eng">Wind and Fire (Repeat)</title>
 </programme>
-<programme start="20261215115000 +0800" stop="20261215120000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">澳門早晨精華篇</title>
-  <title lang="eng">Good Morning Macau : Highlights</title>
+<programme start="20261215115000 +0800" stop="20261215115400 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">健康天天問</title>
+  <title lang="eng">Healthy Q&amp;A</title>
+</programme>
+<programme start="20261215115400 +0800" stop="20261215120000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">澳門經典車小百科</title>
+  <title lang="eng">The Encyclopedia Of Classic Cars</title>
 </programme>
 <programme start="20261215120000 +0800" stop="20261215122000 +0800" channel="9177e4866643873ebf4998de0c56431a">
   <title lang="chi">新聞報道</title>
@@ -1441,41 +1249,9 @@
   <title lang="chi">每日財經</title>
   <title lang="eng">Financial Daily</title>
 </programme>
-<programme start="20261215150000 +0800" stop="20261215152500 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
-</programme>
-<programme start="20261215152500 +0800" stop="20261215153000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">街市情報</title>
-  <title lang="eng">Food Price Update</title>
-</programme>
-<programme start="20261215153000 +0800" stop="20261215160000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
-</programme>
-<programme start="20261215160000 +0800" stop="20261215163000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
-</programme>
-<programme start="20261215163000 +0800" stop="20261215170000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
-</programme>
-<programme start="20261215170000 +0800" stop="20261215172700 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
-</programme>
-<programme start="20261215172700 +0800" stop="20261215173000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">健康天天問</title>
-  <title lang="eng">Healthy Q&amp;A</title>
-</programme>
-<programme start="20261215173000 +0800" stop="20261215175000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
-</programme>
-<programme start="20261215175000 +0800" stop="20261215180000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">帶路行 - 斯里蘭卡篇</title>
-  <title lang="eng">Journey Along the Belt and Road — Sri Lanka Chapter</title>
+<programme start="20261215150000 +0800" stop="20261215180000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">直播中共二十屆五中全會精神宣講會</title>
+  <title lang="eng">Session on the Spirit of the Fifth Plenary Session of the 20th CPC Central Committee (Live)</title>
 </programme>
 <programme start="20261215180000 +0800" stop="20261215180500 +0800" channel="9177e4866643873ebf4998de0c56431a">
   <title lang="chi">新聞報道</title>
@@ -1801,7 +1577,11 @@
   <title lang="chi">重播新聞深度遊</title>
   <title lang="eng">News In Depth (Repeat)</title>
 </programme>
-<programme start="20261217115000 +0800" stop="20261217120000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+<programme start="20261217115000 +0800" stop="20261217115200 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">健康天天問</title>
+  <title lang="eng">Healthy Q&amp;A</title>
+</programme>
+<programme start="20261217115200 +0800" stop="20261217120000 +0800" channel="9177e4866643873ebf4998de0c56431a">
   <title lang="chi">澳門早晨精華篇</title>
   <title lang="eng">Good Morning Macau : Highlights</title>
 </programme>
@@ -1841,65 +1621,13 @@
   <title lang="chi">午間新聞</title>
   <title lang="eng">Noon News</title>
 </programme>
-<programme start="20261217140000 +0800" stop="20261217150000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+<programme start="20261217140000 +0800" stop="20261217145900 +0800" channel="9177e4866643873ebf4998de0c56431a">
   <title lang="chi">每日財經</title>
   <title lang="eng">Financial Daily</title>
 </programme>
-<programme start="20261217150000 +0800" stop="20261217152500 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
-</programme>
-<programme start="20261217152500 +0800" stop="20261217153000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">街市情報</title>
-  <title lang="eng">Food Price Update</title>
-</programme>
-<programme start="20261217153000 +0800" stop="20261217160000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
-</programme>
-<programme start="20261217160000 +0800" stop="20261217163000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
-</programme>
-<programme start="20261217163000 +0800" stop="20261217170000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
-</programme>
-<programme start="20261217170000 +0800" stop="20261217172700 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
-</programme>
-<programme start="20261217172700 +0800" stop="20261217173000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">健康天天問</title>
-  <title lang="eng">Healthy Q&amp;A</title>
-</programme>
-<programme start="20261217173000 +0800" stop="20261217175000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
-</programme>
-<programme start="20261217175000 +0800" stop="20261217180000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">育才成長 築新未來： 青年事務所</title>
-  <title lang="eng">Empowering Youth Shaping Tomorrow</title>
-</programme>
-<programme start="20261217180000 +0800" stop="20261217180500 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
-</programme>
-<programme start="20261217180500 +0800" stop="20261217180700 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">TDM 新視點</title>
-  <title lang="eng">TDM Focus</title>
-</programme>
-<programme start="20261217180700 +0800" stop="20261217183200 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">澳門早晨精華錄</title>
-  <title lang="eng">Repeat of Good Morning Macau</title>
-</programme>
-<programme start="20261217183200 +0800" stop="20261217190000 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">灣區全媒睇</title>
-  <title lang="eng">All About the Greater Bay Area</title>
-</programme>
-<programme start="20261217190000 +0800" stop="20261217195500 +0800" channel="9177e4866643873ebf4998de0c56431a">
-  <title lang="chi">澳視新聞</title>
-  <title lang="eng">TDM News</title>
+<programme start="20261217145900 +0800" stop="20261217195500 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">直播2026 澳門立法會全體會議</title>
+  <title lang="eng">AL Plenary Meeting (Live)</title>
 </programme>
 <programme start="20261217195500 +0800" stop="20261217195800 +0800" channel="9177e4866643873ebf4998de0c56431a">
   <title lang="chi">天氣報告</title>
@@ -1961,69 +1689,205 @@
   <title lang="chi">收台</title>
   <title lang="eng">Close</title>
 </programme>
-<programme start="20261211014000 +0800" stop="20261211034500 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
-  <title lang="chi">直播2026/2027 歐洲聯賽：馬賽 對 切爾達</title>
-  <title lang="eng">UEFA Europa League 2026/2027 : Marseille  vs  Celta Vigo (Live)</title>
+<programme start="20261218070000 +0800" stop="20261218080000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">早晨新聞</title>
+  <title lang="eng">TDM Morning News</title>
 </programme>
-<programme start="20261211034500 +0800" stop="20261211035500 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
-  <title lang="chi">每周體育精華</title>
-  <title lang="eng">Sports Weekly Highlight</title>
+<programme start="20261218080000 +0800" stop="20261218090000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">澳門早晨</title>
+  <title lang="eng">Good Morning Macau</title>
 </programme>
-<programme start="20261211035500 +0800" stop="20261211060000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
-  <title lang="chi">直播2026/2027 歐洲聯賽：AC米蘭 對 新特蘭</title>
-  <title lang="eng">UEFA Europa League 2026/2027 : AC Milan  vs  Sunderland (Live)</title>
+<programme start="20261218090000 +0800" stop="20261218093000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">重播早晨新聞</title>
+  <title lang="eng">TDM Morning News (Repeat)</title>
 </programme>
-<programme start="20261211060000 +0800" stop="20261211092500 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
+<programme start="20261218093000 +0800" stop="20261218100000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">灣區全媒睇</title>
+  <title lang="eng">All About the Greater Bay Area</title>
+</programme>
+<programme start="20261218100000 +0800" stop="20261218103000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">新聞報道</title>
+  <title lang="eng">News Summary</title>
+</programme>
+<programme start="20261218103000 +0800" stop="20261218110000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">新聞報道</title>
+  <title lang="eng">News Summary</title>
+</programme>
+<programme start="20261218110000 +0800" stop="20261218111200 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">新聞報道</title>
+  <title lang="eng">News Summary</title>
+</programme>
+<programme start="20261218111200 +0800" stop="20261218112000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">橫琴攻略</title>
+  <title lang="eng">Hengqin Explorer</title>
+</programme>
+<programme start="20261218112000 +0800" stop="20261218120000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">重播風火台</title>
+  <title lang="eng">Wind and Fire (Repeat)</title>
+</programme>
+<programme start="20261218120000 +0800" stop="20261218122000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">新聞報道</title>
+  <title lang="eng">News Summary</title>
+</programme>
+<programme start="20261218122000 +0800" stop="20261218122700 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">橫琴攻略</title>
+  <title lang="eng">Hengqin Explorer</title>
+</programme>
+<programme start="20261218122700 +0800" stop="20261218123000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">街市情報</title>
+  <title lang="eng">Food Price Update</title>
+</programme>
+<programme start="20261218123000 +0800" stop="20261218125000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">新聞報道</title>
+  <title lang="eng">News Summary</title>
+</programme>
+<programme start="20261218125000 +0800" stop="20261218130000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">四川非遺100（第三季）</title>
+  <title lang="eng">Sichuan Intangible Cultural Heritage (S3)</title>
+</programme>
+<programme start="20261218130000 +0800" stop="20261218131700 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">新聞報道</title>
+  <title lang="eng">News Summary</title>
+</programme>
+<programme start="20261218131700 +0800" stop="20261218132400 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">橫琴攻略</title>
+  <title lang="eng">Hengqin Explorer</title>
+</programme>
+<programme start="20261218132400 +0800" stop="20261218133000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">午間天氣報告</title>
+  <title lang="eng">Noon Weather Report</title>
+</programme>
+<programme start="20261218133000 +0800" stop="20261218140000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">午間新聞</title>
+  <title lang="eng">Noon News</title>
+</programme>
+<programme start="20261218140000 +0800" stop="20261218150000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">每日財經</title>
+  <title lang="eng">Financial Daily</title>
+</programme>
+<programme start="20261218150000 +0800" stop="20261218152500 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">新聞報道</title>
+  <title lang="eng">News Summary</title>
+</programme>
+<programme start="20261218152500 +0800" stop="20261218153000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">街市情報</title>
+  <title lang="eng">Food Price Update</title>
+</programme>
+<programme start="20261218153000 +0800" stop="20261218155700 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">新聞報道</title>
+  <title lang="eng">News Summary</title>
+</programme>
+<programme start="20261218155700 +0800" stop="20261218160000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">健康天天問</title>
+  <title lang="eng">Healthy Q&amp;A</title>
+</programme>
+<programme start="20261218160000 +0800" stop="20261218163000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">新聞報道</title>
+  <title lang="eng">News Summary</title>
+</programme>
+<programme start="20261218163000 +0800" stop="20261218170000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">新聞報道</title>
+  <title lang="eng">News Summary</title>
+</programme>
+<programme start="20261218170000 +0800" stop="20261218173000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">新聞報道</title>
+  <title lang="eng">News Summary</title>
+</programme>
+<programme start="20261218173000 +0800" stop="20261218175000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">新聞報道</title>
+  <title lang="eng">News Summary</title>
+</programme>
+<programme start="20261218175000 +0800" stop="20261218180000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">橫琴攻略</title>
+  <title lang="eng">Hengqin Explorer</title>
+</programme>
+<programme start="20261218180000 +0800" stop="20261218180500 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">新聞報道</title>
+  <title lang="eng">News Summary</title>
+</programme>
+<programme start="20261218180500 +0800" stop="20261218180700 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">TDM 新視點</title>
+  <title lang="eng">TDM Focus</title>
+</programme>
+<programme start="20261218180700 +0800" stop="20261218183200 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">澳門早晨精華錄</title>
+  <title lang="eng">Repeat of Good Morning Macau</title>
+</programme>
+<programme start="20261218183200 +0800" stop="20261218190000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">灣區全媒睇</title>
+  <title lang="eng">All About the Greater Bay Area</title>
+</programme>
+<programme start="20261218190000 +0800" stop="20261218195500 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">澳視新聞</title>
+  <title lang="eng">TDM News</title>
+</programme>
+<programme start="20261218195500 +0800" stop="20261218195800 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">天氣報告</title>
+  <title lang="eng">Weather Report</title>
+</programme>
+<programme start="20261218195800 +0800" stop="20261218200000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">TDM 新視點</title>
+  <title lang="eng">TDM Focus</title>
+</programme>
+<programme start="20261218200000 +0800" stop="20261218203000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">規劃同行 施政解讀 - 司長專訪</title>
+  <title lang="eng">In Conversation with the Secretary</title>
+</programme>
+<programme start="20261218203000 +0800" stop="20261218205700 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">錄播澳視新聞</title>
+  <title lang="eng">TDM News (Taped)</title>
+</programme>
+<programme start="20261218205700 +0800" stop="20261218210000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">健康天天問</title>
+  <title lang="eng">Healthy Q&amp;A</title>
+</programme>
+<programme start="20261218210000 +0800" stop="20261218220000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">錄播澳視新聞</title>
+  <title lang="eng">TDM News (Taped)</title>
+</programme>
+<programme start="20261218220000 +0800" stop="20261218223000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">普通話新聞</title>
+  <title lang="eng">Pu-Tong-Hua News</title>
+</programme>
+<programme start="20261218223000 +0800" stop="20261218230500 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">十點半澳視縱橫：澳視新聞檔案</title>
+  <title lang="eng">Macau News File</title>
+</programme>
+<programme start="20261218230500 +0800" stop="20261218231500 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">育才成長 築新未來： 青年事務所</title>
+  <title lang="eng">Empowering Youth Shaping Tomorrow</title>
+</programme>
+<programme start="20261218231500 +0800" stop="20261218235000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">晚間新聞</title>
+  <title lang="eng">TDM Late News</title>
+</programme>
+<programme start="20261218235000 +0800" stop="20261219000500 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">體育新聞</title>
+  <title lang="eng">Sport News</title>
+</programme>
+<programme start="20261219000500 +0800" stop="20261219003500 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">中國城市報道</title>
+  <title lang="eng">City Report of China</title>
+</programme>
+<programme start="20261219003500 +0800" stop="20261219004500 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">澳門早晨精華篇</title>
+  <title lang="eng">Good Morning Macau : Highlights</title>
+</programme>
+<programme start="20261219004500 +0800" stop="20261219011500 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">錄播普通話新聞</title>
+  <title lang="eng">Pu-Tong-Hua News (Taped)</title>
+</programme>
+<programme start="20261219011500 +0800" stop="20261219015000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">錄播晚間新聞</title>
+  <title lang="eng">TDMLateNews(Taped)</title>
+</programme>
+<programme start="20261219015000 +0800" stop="20261219020000 +0800" channel="9177e4866643873ebf4998de0c56431a">
+  <title lang="chi">重播體育新聞</title>
+  <title lang="eng">Sport News (Repeat)</title>
+</programme>
+<programme start="20261219020000 +0800" stop="20261219070000 +0800" channel="9177e4866643873ebf4998de0c56431a">
   <title lang="chi">收台</title>
   <title lang="eng">Close</title>
-</programme>
-<programme start="20261211092500 +0800" stop="20261211130000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
-  <title lang="chi">直播2026世界羽毛球巡迴賽 – 總決賽：第三輪</title>
-  <title lang="eng">BWF World Tour Finals 2026 : Group Stage - Day 3 (Live)</title>
-</programme>
-<programme start="20261211130000 +0800" stop="20261211130500 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
-  <title lang="chi">體育新聞</title>
-  <title lang="eng">Sport News</title>
-</programme>
-<programme start="20261211130500 +0800" stop="20261211153000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
-  <title lang="chi">直播2026世界羽毛球巡迴賽 – 總決賽：第三輪</title>
-  <title lang="eng">BWF World Tour Finals 2026 : Group Stage - Day 3 (Live)</title>
-</programme>
-<programme start="20261211153000 +0800" stop="20261211161000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
-  <title lang="chi">環球體育</title>
-  <title lang="eng">Global Sports</title>
-</programme>
-<programme start="20261211161000 +0800" stop="20261211205000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
-  <title lang="chi">2026温布頓網球錦標賽：男單8強</title>
-  <title lang="eng">Wimbledon Championships 2026 (Edited Version) :  Men&apos;s Single Quarter-Final</title>
-</programme>
-<programme start="20261211205000 +0800" stop="20261211210000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
-  <title lang="chi">體育新聞</title>
-  <title lang="eng">Sport News</title>
-</programme>
-<programme start="20261211210000 +0800" stop="20261211214000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
-  <title lang="chi">2026/2027西班牙甲組足球聯賽精華</title>
-  <title lang="eng">La Liga 2026/2027 Highlights</title>
-</programme>
-<programme start="20261211214000 +0800" stop="20261211215000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
-  <title lang="chi">每周體育精華</title>
-  <title lang="eng">Sports Weekly Highlight</title>
-</programme>
-<programme start="20261211215000 +0800" stop="20261211220000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
-  <title lang="chi">澳門經典車小百科</title>
-  <title lang="eng">The Encyclopedia Of Classic Cars</title>
-</programme>
-<programme start="20261211220000 +0800" stop="20261211225000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
-  <title lang="chi">2026/2027歐洲聯賽及歐洲協會聯賽精華</title>
-  <title lang="eng">UEFA Europa League / UEFA Conference League 2026/2027 Highlights</title>
-</programme>
-<programme start="20261211225000 +0800" stop="20261211230000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
-  <title lang="chi">體育新聞</title>
-  <title lang="eng">Sport News</title>
-</programme>
-<programme start="20261211230000 +0800" stop="20261212010000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
-  <title lang="chi">錄播2026/2027 歐洲聯賽：般尼茅夫 對 柏辛域陀尼亞</title>
-  <title lang="eng">UEFA Europa League 2026/2027 : AFC Bournemouth  vs  Viktoria Plzen  (Taped)</title>
 </programme>
 <programme start="20261212010000 +0800" stop="20261212100000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
   <title lang="chi">收台</title>
@@ -2393,189 +2257,69 @@
   <title lang="chi">收台</title>
   <title lang="eng">Close</title>
 </programme>
-<programme start="20261211020000 +0800" stop="20261211025000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">葡語新聞</title>
-  <title lang="eng">Telejornal</title>
+<programme start="20261218100000 +0800" stop="20261218125000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
+  <title lang="chi">2026温布頓網球錦標賽：女單決賽</title>
+  <title lang="eng">Wimbledon Championships 2026 (Edited Version) : Women&apos;s Single Final</title>
 </programme>
-<programme start="20261211025000 +0800" stop="20261211031000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">澳門早晨精華錄</title>
-  <title lang="eng">Repeat of Good Morning Macau</title>
+<programme start="20261218125000 +0800" stop="20261218130000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
+  <title lang="chi">每周體育精華</title>
+  <title lang="eng">Sports Weekly Highlight</title>
 </programme>
-<programme start="20261211031000 +0800" stop="20261211033000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">詩詞有故事</title>
-  <title lang="eng">Tales of Verses</title>
+<programme start="20261218130000 +0800" stop="20261218131500 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
+  <title lang="chi">體育新聞</title>
+  <title lang="eng">Sport News</title>
 </programme>
-<programme start="20261211033000 +0800" stop="20261211034000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">國寶時刻</title>
-  <title lang="eng">Shining Treasures of China</title>
+<programme start="20261218131500 +0800" stop="20261218143500 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
+  <title lang="chi">愛知．名古屋第20屆亞運會：男子長拳</title>
+  <title lang="eng">The 20th Asian Games Aichi-Nagoya 2026 (Edited Version)</title>
 </programme>
-<programme start="20261211034000 +0800" stop="20261211043000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">燦爛的風和海</title>
-  <title lang="eng">Begin Again</title>
+<programme start="20261218143500 +0800" stop="20261218153000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
+  <title lang="chi">愛知．名古屋第20屆亞運會：女子長拳</title>
+  <title lang="eng">The 20th Asian Games Aichi-Nagoya 2026 (Edited Version)</title>
 </programme>
-<programme start="20261211043000 +0800" stop="20261211044000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">家家有餸煮</title>
-  <title lang="eng">Home Cooking</title>
+<programme start="20261218153000 +0800" stop="20261218161000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
+  <title lang="chi">環球體育</title>
+  <title lang="eng">Global Sports</title>
 </programme>
-<programme start="20261211044000 +0800" stop="20261211053000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">葡語新聞</title>
-  <title lang="eng">Telejornal</title>
+<programme start="20261218161000 +0800" stop="20261218181000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
+  <title lang="chi">2026温布頓網球錦標賽：女雙決賽</title>
+  <title lang="eng">Wimbledon Championships 2026 (Edited Version) : Women&apos;s Double Final</title>
 </programme>
-<programme start="20261211053000 +0800" stop="20261211060000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">絲路時間U Silk - 尋根</title>
-  <title lang="eng">U Silk - Searching for roots in Canton</title>
+<programme start="20261218181000 +0800" stop="20261218190500 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
+  <title lang="chi">2026 國際單車聯盟世界錦標賽精華</title>
+  <title lang="eng">2026 UCI World Championships Highlights</title>
 </programme>
-<programme start="20261211060000 +0800" stop="20261211070000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">莫桑比克的魅力</title>
-  <title lang="eng">Encantos de Moçambique</title>
+<programme start="20261218190500 +0800" stop="20261218200000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
+  <title lang="chi">2026街頭聯盟滑板賽精華：第五集 里約熱內盧站 - 男子組</title>
+  <title lang="eng">Street League Skateboarding Highlights 2026: ep.5  RIO Men Highlight Show</title>
 </programme>
-<programme start="20261211070000 +0800" stop="20261211072000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+<programme start="20261218200000 +0800" stop="20261218204000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
+  <title lang="chi">2026/2027西班牙甲組足球聯賽精華</title>
+  <title lang="eng">La Liga 2026/2027 Highlights</title>
+</programme>
+<programme start="20261218204000 +0800" stop="20261218205000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
   <title lang="chi">澳門經典車小百科</title>
   <title lang="eng">The Encyclopedia Of Classic Cars</title>
 </programme>
-<programme start="20261211072000 +0800" stop="20261211073000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">好書分享</title>
-  <title lang="eng">Livros Com João Guedes</title>
+<programme start="20261218205000 +0800" stop="20261218210000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
+  <title lang="chi">體育新聞</title>
+  <title lang="eng">Sport News</title>
 </programme>
-<programme start="20261211073000 +0800" stop="20261211080000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">英語新聞</title>
-  <title lang="eng">TDM News</title>
+<programme start="20261218210000 +0800" stop="20261218225500 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
+  <title lang="chi">2026/2027 歐洲聯賽：AC米蘭 對 新特蘭</title>
+  <title lang="eng">UEFA Europa League 2026/2027 : AC Milan  vs  Sunderland</title>
 </programme>
-<programme start="20261211080000 +0800" stop="20261211083000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">“葡”出個味蕾</title>
-  <title lang="eng">Saboroso</title>
+<programme start="20261218225500 +0800" stop="20261218230000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
+  <title lang="chi">體育新聞</title>
+  <title lang="eng">Sport News</title>
 </programme>
-<programme start="20261211083000 +0800" stop="20261211085300 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">家家有本事</title>
-  <title lang="eng">Family Affairs</title>
+<programme start="20261218230000 +0800" stop="20261219010000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
+  <title lang="chi">2026/2027歐洲冠軍聯賽 ：巴迪斯拉華 對 薩克達</title>
+  <title lang="eng">UEFA Champions League 2026/2027 : Slovan Bratislava  vs  Shakhtar Donetsk</title>
 </programme>
-<programme start="20261211085300 +0800" stop="20261211092000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">灣區全媒睇</title>
-  <title lang="eng">All About the Greater Bay Area</title>
-</programme>
-<programme start="20261211092000 +0800" stop="20261211100000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">風火台</title>
-  <title lang="eng">Wind and Fire</title>
-</programme>
-<programme start="20261211100000 +0800" stop="20261211103000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">粵語新聞</title>
-  <title lang="eng">TDM Morning News</title>
-</programme>
-<programme start="20261211103000 +0800" stop="20261211112000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">燦爛的風和海</title>
-  <title lang="eng">Begin Again</title>
-</programme>
-<programme start="20261211112000 +0800" stop="20261211115000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">美味緣是您</title>
-  <title lang="eng">Taste Of Love</title>
-</programme>
-<programme start="20261211115000 +0800" stop="20261211122000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">“葡”出個味蕾</title>
-  <title lang="eng">Saboroso</title>
-</programme>
-<programme start="20261211122000 +0800" stop="20261211130000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">風火台</title>
-  <title lang="eng">Wind and Fire</title>
-</programme>
-<programme start="20261211130000 +0800" stop="20261211133500 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">澳門經典車小百科</title>
-  <title lang="eng">The Encyclopedia Of Classic Cars</title>
-</programme>
-<programme start="20261211133500 +0800" stop="20261211140000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">家家有本事</title>
-  <title lang="eng">Family Affairs</title>
-</programme>
-<programme start="20261211140000 +0800" stop="20261211143000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">粵語新聞</title>
-  <title lang="eng">TDM Morning News</title>
-</programme>
-<programme start="20261211143000 +0800" stop="20261211145200 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">AI 劇場 解夢人</title>
-  <title lang="eng">O Intérprete de Sonhos</title>
-</programme>
-<programme start="20261211145200 +0800" stop="20261211150000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">澳門世遺短片</title>
-  <title lang="eng">Macau World Heritage</title>
-</programme>
-<programme start="20261211150000 +0800" stop="20261211155000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">葡語新聞</title>
-  <title lang="eng">Telejornal</title>
-</programme>
-<programme start="20261211155000 +0800" stop="20261211160500 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">錫蘭王子東行記</title>
-  <title lang="eng">The Prince of  Ceylon&apos;s Journey To The East    </title>
-</programme>
-<programme start="20261211160500 +0800" stop="20261211165500 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">燦爛的風和海</title>
-  <title lang="eng">Begin Again</title>
-</programme>
-<programme start="20261211165500 +0800" stop="20261211175500 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">莫桑比克的魅力</title>
-  <title lang="eng">Encantos de Moçambique</title>
-</programme>
-<programme start="20261211175500 +0800" stop="20261211182000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">“葡”出個味蕾</title>
-  <title lang="eng">Saboroso</title>
-</programme>
-<programme start="20261211182000 +0800" stop="20261211184000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">澳門經典車小百科</title>
-  <title lang="eng">The Encyclopedia Of Classic Cars</title>
-</programme>
-<programme start="20261211184000 +0800" stop="20261211190000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">澳門早晨精華錄</title>
-  <title lang="eng">Repeat of Good Morning Macau</title>
-</programme>
-<programme start="20261211190000 +0800" stop="20261211192200 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">家家有本事</title>
-  <title lang="eng">Family Affairs</title>
-</programme>
-<programme start="20261211192200 +0800" stop="20261211200000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">風火台</title>
-  <title lang="eng">Wind and Fire</title>
-</programme>
-<programme start="20261211200000 +0800" stop="20261211210000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">粵語新聞</title>
-  <title lang="eng">TDM News</title>
-</programme>
-<programme start="20261211210000 +0800" stop="20261211213000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">灣區全媒睇</title>
-  <title lang="eng">All About the Greater Bay Area</title>
-</programme>
-<programme start="20261211213000 +0800" stop="20261211215000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">詩詞有故事</title>
-  <title lang="eng">Tales of Verses</title>
-</programme>
-<programme start="20261211215000 +0800" stop="20261211220000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">家家有餸煮</title>
-  <title lang="eng">Home Cooking</title>
-</programme>
-<programme start="20261211220000 +0800" stop="20261211225000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">粵語新聞</title>
-  <title lang="eng">TDM News</title>
-</programme>
-<programme start="20261211225000 +0800" stop="20261211234000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">葡語新聞</title>
-  <title lang="eng">Telejornal</title>
-</programme>
-<programme start="20261211234000 +0800" stop="20261212000200 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">家家有本事</title>
-  <title lang="eng">Family Affairs</title>
-</programme>
-<programme start="20261212000200 +0800" stop="20261212004800 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">葡語體育</title>
-  <title lang="eng">TDM Desporto</title>
-</programme>
-<programme start="20261212004800 +0800" stop="20261212010000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">葡文節目重溫 - 葡式烹飪</title>
-  <title lang="eng">Passado Em Foco</title>
-</programme>
-<programme start="20261212010000 +0800" stop="20261212013000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">馬交遊﹕澳門Chill 好玩</title>
-  <title lang="eng">Macau. Chill. Viva.</title>
-</programme>
-<programme start="20261212013000 +0800" stop="20261212020000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">英語新聞</title>
-  <title lang="eng">TDM News</title>
+<programme start="20261219010000 +0800" stop="20261219100000 +0800" channel="e7b5ed2b72ca4713d17cc4ecb77eb865">
+  <title lang="chi">收台</title>
+  <title lang="eng">Close</title>
 </programme>
 <programme start="20261212020000 +0800" stop="20261212025000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
   <title lang="chi">葡語新聞</title>
@@ -3114,14 +2858,14 @@
   <title lang="eng">Macau Chat Room</title>
 </programme>
 <programme start="20261215000200 +0800" stop="20261215003000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">記憶的印記</title>
-  <title lang="eng">Pontos de Memória</title>
+  <title lang="chi">TDM 訪談</title>
+  <title lang="eng">TDM Entrevista com Carlos André, Professor Universitário</title>
 </programme>
-<programme start="20261215003000 +0800" stop="20261215010000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+<programme start="20261215003500 +0800" stop="20261215010000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
   <title lang="chi">好豐味 2</title>
   <title lang="eng">Ui di Sabroso - Sr. 2</title>
 </programme>
-<programme start="20261215010000 +0800" stop="20261215013000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+<programme start="20261215010500 +0800" stop="20261215013000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
   <title lang="chi">馬交遊﹕澳門Chill 好玩</title>
   <title lang="eng">Macau. Chill. Viva.</title>
 </programme>
@@ -3153,13 +2897,9 @@
   <title lang="chi">絲路時間U Silk - 探訪古都西安</title>
   <title lang="eng">U Silk - Home of the terracotta warriors</title>
 </programme>
-<programme start="20261215060000 +0800" stop="20261215062400 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">記憶的印記</title>
-  <title lang="eng">Pontos de Memória</title>
-</programme>
-<programme start="20261215062400 +0800" stop="20261215063000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">好書分享</title>
-  <title lang="eng">Livros Com João Guedes</title>
+<programme start="20261215060000 +0800" stop="20261215063000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">TDM 訪談</title>
+  <title lang="eng">TDM Entrevista com Carlos André, Professor Universitário</title>
 </programme>
 <programme start="20261215063000 +0800" stop="20261215070000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
   <title lang="chi">好豐味 2</title>
@@ -3249,13 +2989,9 @@
   <title lang="chi">燦爛的風和海</title>
   <title lang="eng">Begin Again</title>
 </programme>
-<programme start="20261215165500 +0800" stop="20261215172000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">記憶的印記</title>
-  <title lang="eng">Pontos de Memória</title>
-</programme>
-<programme start="20261215172000 +0800" stop="20261215173500 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
-  <title lang="chi">好豐味 2</title>
-  <title lang="eng">Ui di Sabroso - Sr. 2</title>
+<programme start="20261215170000 +0800" stop="20261215173500 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">TDM 訪談</title>
+  <title lang="eng">TDM Entrevista com Carlos André, Professor Universitário</title>
 </programme>
 <programme start="20261215173500 +0800" stop="20261215181000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
   <title lang="chi">拳心</title>
@@ -3677,77 +3413,197 @@
   <title lang="chi">澳門人澳門事</title>
   <title lang="eng">Our People, Our Life</title>
 </programme>
-<programme start="20261211014000 +0800" stop="20261211034500 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
-  <title lang="chi">直播2026/2027歐洲協會聯賽: 費雷堡 對  彭拿典奈高斯</title>
-  <title lang="eng">UEFA Conference League 2026/2027 : Freiburg  vs  Panathinaikos (Live)</title>
+<programme start="20261218000200 +0800" stop="20261218003000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">記憶的印記</title>
+  <title lang="eng">Pontos de Memória</title>
 </programme>
-<programme start="20261211034500 +0800" stop="20261211035500 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
-  <title lang="chi">烈火，鮮血與旗幟</title>
-  <title lang="eng">The Story of Relics</title>
+<programme start="20261218003000 +0800" stop="20261218010000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">石韻風華(第二季)</title>
+  <title lang="eng">Shijiazhuang Intangible Cultural Heritage (S2)</title>
 </programme>
-<programme start="20261211035500 +0800" stop="20261211060000 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
-  <title lang="chi">直播2026/2027歐洲協會聯賽: 白禮頓  對  摩納哥</title>
-  <title lang="eng">UEFA Conference League 2026/2027 :  Brighton &amp; Hove Albion  vs  Monaco (Live)</title>
+<programme start="20261218010000 +0800" stop="20261218013000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">馬交遊﹕澳門Chill 好玩</title>
+  <title lang="eng">Macau. Chill. Viva.</title>
 </programme>
-<programme start="20261211060000 +0800" stop="20261211100000 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
-  <title lang="chi">收台</title>
-  <title lang="eng">Close</title>
+<programme start="20261218013000 +0800" stop="20261218020000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">英語新聞</title>
+  <title lang="eng">TDM News</title>
 </programme>
-<programme start="20261211100000 +0800" stop="20261211130300 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
-  <title lang="chi">好劇連場: 一起深呼吸</title>
-  <title lang="eng">Breath of Desting</title>
+<programme start="20261218020000 +0800" stop="20261218025000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">葡語新聞</title>
+  <title lang="eng">Telejornal</title>
 </programme>
-<programme start="20261211130300 +0800" stop="20261211160000 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
-  <title lang="chi">好劇連場: 救了一萬次的你</title>
-  <title lang="eng">Love in A Loop</title>
-</programme>
-<programme start="20261211160000 +0800" stop="20261211160600 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
-  <title lang="chi">國寶時刻</title>
-  <title lang="eng">Shining Treasures of China</title>
-</programme>
-<programme start="20261211160600 +0800" stop="20261211163500 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
-  <title lang="chi">藝術素養公開課</title>
-  <title lang="eng">Learning the Cello</title>
-</programme>
-<programme start="20261211163500 +0800" stop="20261211173000 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
-  <title lang="chi">街頭藝術挑戰</title>
-  <title lang="eng">Street Art Challenge Season 1</title>
-</programme>
-<programme start="20261211173000 +0800" stop="20261211175800 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
+<programme start="20261218025000 +0800" stop="20261218031000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
   <title lang="chi">澳門早晨精華錄</title>
   <title lang="eng">Repeat of Good Morning Macau</title>
 </programme>
-<programme start="20261211175800 +0800" stop="20261211180000 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
-  <title lang="chi">TDM 新視點</title>
-  <title lang="eng">TDM Focus</title>
+<programme start="20261218031000 +0800" stop="20261218033000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">詩詞有故事</title>
+  <title lang="eng">Tales of Verses</title>
 </programme>
-<programme start="20261211180000 +0800" stop="20261211182500 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
-  <title lang="chi">籃球旋風 第二季</title>
-  <title lang="eng">Dream For Rim S2</title>
+<programme start="20261218033000 +0800" stop="20261218034000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">國寶時刻</title>
+  <title lang="eng">Shining Treasures of China</title>
 </programme>
-<programme start="20261211182500 +0800" stop="20261211200000 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
-  <title lang="chi">九部的檢察官</title>
-  <title lang="eng">For The Young Ones</title>
+<programme start="20261218034000 +0800" stop="20261218043000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">燦爛的風和海</title>
+  <title lang="eng">Begin Again</title>
 </programme>
-<programme start="20261211200000 +0800" stop="20261211203000 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
-  <title lang="chi">青春有歌</title>
-  <title lang="eng">Songs of Youth</title>
+<programme start="20261218043000 +0800" stop="20261218044000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">家家有餸煮</title>
+  <title lang="eng">Home Cooking</title>
 </programme>
-<programme start="20261211203000 +0800" stop="20261211212500 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
-  <title lang="chi">致命預報</title>
-  <title lang="eng">Fatal Forecast</title>
+<programme start="20261218044000 +0800" stop="20261218053000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">葡語新聞</title>
+  <title lang="eng">Telejornal</title>
 </programme>
-<programme start="20261211212500 +0800" stop="20261211213500 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
-  <title lang="chi">烈火，鮮血與旗幟</title>
-  <title lang="eng">The Story of Relics</title>
+<programme start="20261218053000 +0800" stop="20261218060000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">絲路時間U Silk - 在中國乘火車之新絲綢之路</title>
+  <title lang="eng">U Silk - Riding Rails in China</title>
 </programme>
-<programme start="20261211213500 +0800" stop="20261211231000 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
-  <title lang="chi">九部的檢察官</title>
-  <title lang="eng">For The Young Ones</title>
+<programme start="20261218060000 +0800" stop="20261218062400 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">記憶的印記</title>
+  <title lang="eng">Pontos de Memória</title>
 </programme>
-<programme start="20261211231000 +0800" stop="20261212000100 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
-  <title lang="chi">三吃客</title>
-  <title lang="eng">Foodie Trio</title>
+<programme start="20261218062400 +0800" stop="20261218063000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">鈷彩凝珍</title>
+  <title lang="eng">Cobalt &amp; Clay</title>
+</programme>
+<programme start="20261218063000 +0800" stop="20261218070000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">石韻風華(第二季)</title>
+  <title lang="eng">Shijiazhuang Intangible Cultural Heritage (S2)</title>
+</programme>
+<programme start="20261218070000 +0800" stop="20261218073000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">#文青這樣玩</title>
+  <title lang="eng">#Hipster&apos;s Choice</title>
+</programme>
+<programme start="20261218073000 +0800" stop="20261218080000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">英語新聞</title>
+  <title lang="eng">TDM News</title>
+</programme>
+<programme start="20261218080000 +0800" stop="20261218083000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">唐‧西豐味</title>
+  <title lang="eng">Chinese ‧Western Pastries</title>
+</programme>
+<programme start="20261218083000 +0800" stop="20261218085300 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">家家有本事</title>
+  <title lang="eng">Family Affairs</title>
+</programme>
+<programme start="20261218085300 +0800" stop="20261218092000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">灣區全媒睇</title>
+  <title lang="eng">All About the Greater Bay Area</title>
+</programme>
+<programme start="20261218092000 +0800" stop="20261218100000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">風火台</title>
+  <title lang="eng">Wind and Fire</title>
+</programme>
+<programme start="20261218100000 +0800" stop="20261218103000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">粵語新聞</title>
+  <title lang="eng">TDM Morning News</title>
+</programme>
+<programme start="20261218103000 +0800" stop="20261218112000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">燦爛的風和海</title>
+  <title lang="eng">Begin Again</title>
+</programme>
+<programme start="20261218112000 +0800" stop="20261218115000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">馬交遊﹕澳門Chill 好玩</title>
+  <title lang="eng">Macau. Chill. Viva.</title>
+</programme>
+<programme start="20261218115000 +0800" stop="20261218122000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">唐‧西豐味</title>
+  <title lang="eng">Chinese ‧Western Pastries</title>
+</programme>
+<programme start="20261218122000 +0800" stop="20261218130000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">風火台</title>
+  <title lang="eng">Wind and Fire</title>
+</programme>
+<programme start="20261218130000 +0800" stop="20261218133000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">#文青這樣玩</title>
+  <title lang="eng">#Hipster&apos;s Choice</title>
+</programme>
+<programme start="20261218133000 +0800" stop="20261218135300 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">家家有本事</title>
+  <title lang="eng">Family Affairs</title>
+</programme>
+<programme start="20261218135300 +0800" stop="20261218140000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">好書分享</title>
+  <title lang="eng">Livros Com João Guedes</title>
+</programme>
+<programme start="20261218140000 +0800" stop="20261218143000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">粵語新聞</title>
+  <title lang="eng">TDM Morning News</title>
+</programme>
+<programme start="20261218143000 +0800" stop="20261218150000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">馬交遊﹕澳門Chill 好玩</title>
+  <title lang="eng">Macau. Chill. Viva.</title>
+</programme>
+<programme start="20261218150000 +0800" stop="20261218155000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">葡語新聞</title>
+  <title lang="eng">Telejornal</title>
+</programme>
+<programme start="20261218155000 +0800" stop="20261218160500 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">錫蘭王子東行記</title>
+  <title lang="eng">The Prince of  Ceylon&apos;s Journey To The East    </title>
+</programme>
+<programme start="20261218160500 +0800" stop="20261218165500 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">燦爛的風和海</title>
+  <title lang="eng">Begin Again</title>
+</programme>
+<programme start="20261218165500 +0800" stop="20261218172000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">記憶的印記</title>
+  <title lang="eng">Pontos de Memória</title>
+</programme>
+<programme start="20261218172000 +0800" stop="20261218175000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">石韻風華(第二季)</title>
+  <title lang="eng">Shijiazhuang Intangible Cultural Heritage (S2)</title>
+</programme>
+<programme start="20261218175000 +0800" stop="20261218181500 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">唐‧西豐味</title>
+  <title lang="eng">Chinese ‧Western Pastries</title>
+</programme>
+<programme start="20261218181500 +0800" stop="20261218184000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">#文青這樣玩</title>
+  <title lang="eng">#Hipster&apos;s Choice</title>
+</programme>
+<programme start="20261218184000 +0800" stop="20261218190000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">澳門早晨精華錄</title>
+  <title lang="eng">Repeat of Good Morning Macau</title>
+</programme>
+<programme start="20261218190000 +0800" stop="20261218192200 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">家家有本事</title>
+  <title lang="eng">Family Affairs</title>
+</programme>
+<programme start="20261218192200 +0800" stop="20261218200000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">風火台</title>
+  <title lang="eng">Wind and Fire</title>
+</programme>
+<programme start="20261218200000 +0800" stop="20261218210000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">粵語新聞</title>
+  <title lang="eng">TDM News</title>
+</programme>
+<programme start="20261218210000 +0800" stop="20261218213000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">灣區全媒睇</title>
+  <title lang="eng">All About the Greater Bay Area</title>
+</programme>
+<programme start="20261218213000 +0800" stop="20261218215000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">詩詞有故事</title>
+  <title lang="eng">Tales of Verses</title>
+</programme>
+<programme start="20261218215000 +0800" stop="20261218220000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">家家有餸煮</title>
+  <title lang="eng">Home Cooking</title>
+</programme>
+<programme start="20261218220000 +0800" stop="20261218225000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">粵語新聞</title>
+  <title lang="eng">TDM News</title>
+</programme>
+<programme start="20261218225000 +0800" stop="20261218234000 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">葡語新聞</title>
+  <title lang="eng">Telejornal</title>
+</programme>
+<programme start="20261218234000 +0800" stop="20261219000200 +0800" channel="26ca8bca7ad248870024f6d5f797b6e3">
+  <title lang="chi">家家有本事</title>
+  <title lang="eng">Family Affairs</title>
 </programme>
 <programme start="20261212000100 +0800" stop="20261212092500 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
   <title lang="chi">收台</title>
@@ -4109,213 +3965,65 @@
   <title lang="chi">收台</title>
   <title lang="eng">Close</title>
 </programme>
-<programme start="20261211012700 +0800" stop="20261211023500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">今日宜加油</title>
-  <title lang="eng">Never Give Up</title>
+<programme start="20261218100000 +0800" stop="20261218130200 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
+  <title lang="chi">好劇連場: 駐站</title>
+  <title lang="eng">Railway Police</title>
 </programme>
-<programme start="20261211023500 +0800" stop="20261211025000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">Z世代 青年說第二季</title>
-  <title lang="eng">The CHOICE OF GENZ</title>
+<programme start="20261218130200 +0800" stop="20261218154500 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
+  <title lang="chi">好劇連場: 快樂王子</title>
+  <title lang="eng">Happy Prince</title>
 </programme>
-<programme start="20261211025000 +0800" stop="20261211030000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">四川非遺100 - 第五季</title>
-  <title lang="eng">Sichuan Intangible Cultural Heritage (S5)</title>
+<programme start="20261218154500 +0800" stop="20261218160500 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
+  <title lang="chi">國寶時刻</title>
+  <title lang="eng">Shining Treasures of China</title>
 </programme>
-<programme start="20261211030000 +0800" stop="20261211032500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">錄播普通話新聞</title>
-  <title lang="eng">Pu-Tong-Hua News</title>
+<programme start="20261218160500 +0800" stop="20261218163500 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
+  <title lang="chi">一個人鐵道行 3</title>
+  <title lang="eng">Railway Traveler 3</title>
 </programme>
-<programme start="20261211032500 +0800" stop="20261211040000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">錄播晚間新聞</title>
-  <title lang="eng">TDM Late News</title>
+<programme start="20261218163500 +0800" stop="20261218173000 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
+  <title lang="chi">街頭藝術挑戰</title>
+  <title lang="eng">Street Art Challenge Season 1</title>
 </programme>
-<programme start="20261211040000 +0800" stop="20261211042500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">教煮CHILL 好玩</title>
-  <title lang="eng">Cooking ‧ Chill ‧ Viva</title>
-</programme>
-<programme start="20261211042500 +0800" stop="20261211044700 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+<programme start="20261218173000 +0800" stop="20261218175300 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
   <title lang="chi">澳門早晨精華錄</title>
   <title lang="eng">Repeat of Good Morning Macau</title>
 </programme>
-<programme start="20261211044700 +0800" stop="20261211052500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">重播風火台</title>
-  <title lang="eng">Wind and Fire (Repeat)</title>
-</programme>
-<programme start="20261211052500 +0800" stop="20261211070000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">七夜雪</title>
-  <title lang="eng">Snowy Night Timeless Love</title>
-</programme>
-<programme start="20261211070000 +0800" stop="20261211080000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">早晨新聞</title>
-  <title lang="eng">TDM Morning News</title>
-</programme>
-<programme start="20261211080000 +0800" stop="20261211090000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">澳門早晨</title>
-  <title lang="eng">Good Morning Macau</title>
-</programme>
-<programme start="20261211090000 +0800" stop="20261211090200 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+<programme start="20261218175300 +0800" stop="20261218175500 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
   <title lang="chi">TDM 新視點</title>
   <title lang="eng">TDM Focus</title>
 </programme>
-<programme start="20261211090200 +0800" stop="20261211092500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">教煮CHILL 好玩</title>
-  <title lang="eng">Cooking ‧ Chill ‧ Viva</title>
+<programme start="20261218175500 +0800" stop="20261218182500 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
+  <title lang="chi">敦煌的故事</title>
+  <title lang="eng">The Story of Dunhuang</title>
 </programme>
-<programme start="20261211092500 +0800" stop="20261211095700 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">人類的記憶 ─ 中國的世界遺產 瑤池黃龍</title>
-  <title lang="eng">Huanglong Scenic Area</title>
+<programme start="20261218182500 +0800" stop="20261218200000 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
+  <title lang="chi">九部的檢察官</title>
+  <title lang="eng">For The Young Ones</title>
 </programme>
-<programme start="20261211095700 +0800" stop="20261211100000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">健康天天問</title>
-  <title lang="eng">Healthy Q&amp;A</title>
+<programme start="20261218200000 +0800" stop="20261218203000 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
+  <title lang="chi">青春有歌</title>
+  <title lang="eng">Songs of Youth</title>
 </programme>
-<programme start="20261211100000 +0800" stop="20261211103000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">新聞報道</title>
-  <title lang="eng">News Summary</title>
+<programme start="20261218203000 +0800" stop="20261218212500 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
+  <title lang="chi">致命預報</title>
+  <title lang="eng">Fatal Forecast</title>
 </programme>
-<programme start="20261211103000 +0800" stop="20261211111000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">重播風火台</title>
-  <title lang="eng">Wind and Fire (Repeat)</title>
+<programme start="20261218212500 +0800" stop="20261218213500 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
+  <title lang="chi">來宵夜吧</title>
+  <title lang="eng">Grab A Bite Tonight</title>
 </programme>
-<programme start="20261211111000 +0800" stop="20261211111500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">TDM 新視點</title>
-  <title lang="eng">TDM Focus</title>
+<programme start="20261218213500 +0800" stop="20261218231000 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
+  <title lang="chi">九部的檢察官</title>
+  <title lang="eng">For The Young Ones</title>
 </programme>
-<programme start="20261211111500 +0800" stop="20261211123500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">今日宜加油</title>
-  <title lang="eng">Never Give Up</title>
+<programme start="20261218231000 +0800" stop="20261219000100 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
+  <title lang="chi">三吃客</title>
+  <title lang="eng">Foodie Trio</title>
 </programme>
-<programme start="20261211123500 +0800" stop="20261211125000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">四川非遺100 - 第五季</title>
-  <title lang="eng">Sichuan Intangible Cultural Heritage (S5)</title>
-</programme>
-<programme start="20261211125000 +0800" stop="20261211130500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">考古者說</title>
-  <title lang="eng">The Tales of Archaeologists</title>
-</programme>
-<programme start="20261211130500 +0800" stop="20261211131200 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">神奇生物在哪裡</title>
-  <title lang="eng">Wildlife Haven: China</title>
-</programme>
-<programme start="20261211131200 +0800" stop="20261211131700 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">“你問我答”粵澳法律直播間 </title>
-  <title lang="eng">&quot;You Ask, We Answer&quot; Guangdong-Macao Laws Livestream</title>
-</programme>
-<programme start="20261211131700 +0800" stop="20261211132400 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">橫琴攻略</title>
-  <title lang="eng">Hengqin Explorer</title>
-</programme>
-<programme start="20261211132400 +0800" stop="20261211133000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">午間天氣報告</title>
-  <title lang="eng">Noon Weather Report</title>
-</programme>
-<programme start="20261211133000 +0800" stop="20261211140000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">午間新聞</title>
-  <title lang="eng">Noon News</title>
-</programme>
-<programme start="20261211140000 +0800" stop="20261211150000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">每日財經</title>
-  <title lang="eng">Financial Daily</title>
-</programme>
-<programme start="20261211150000 +0800" stop="20261211154000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">重播風火台</title>
-  <title lang="eng">Wind and Fire (Repeat)</title>
-</programme>
-<programme start="20261211154000 +0800" stop="20261211160000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">澳門早晨精華錄</title>
-  <title lang="eng">Repeat of Good Morning Macau</title>
-</programme>
-<programme start="20261211160000 +0800" stop="20261211160500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">兒童節目︰鉛筆塗鴉創意動畫</title>
-  <title lang="eng">Children Programme: Pencilmation</title>
-</programme>
-<programme start="20261211160500 +0800" stop="20261211163000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">兒童節目︰舒克貝塔 第2季</title>
-  <title lang="eng">Children Programme: Shuke Beita 2</title>
-</programme>
-<programme start="20261211163000 +0800" stop="20261211165600 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">兒童節目︰妙奇變身少女第1季</title>
-  <title lang="eng">Children Programme: Heronimals</title>
-</programme>
-<programme start="20261211165600 +0800" stop="20261211170000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">兒童節目︰萌浪兔 第2季</title>
-  <title lang="eng">Children Programme: Molang Season 2</title>
-</programme>
-<programme start="20261211170000 +0800" stop="20261211180000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">兒童節目︰開心超人聯盟 勇敢之城 1  棋獸傳奇 (第十九季)</title>
-  <title lang="eng">Children Programme: The Brave City  : Legend of Mystical Beasts</title>
-</programme>
-<programme start="20261211180000 +0800" stop="20261211184300 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">動感教菁</title>
-  <title lang="eng">Educação E Juventude Dinãmica</title>
-</programme>
-<programme start="20261211184300 +0800" stop="20261211185000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">橫琴攻略</title>
-  <title lang="eng">Hengqin Explorer</title>
-</programme>
-<programme start="20261211185000 +0800" stop="20261211190000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">新聞提要</title>
-  <title lang="eng">News   Summary</title>
-</programme>
-<programme start="20261211190000 +0800" stop="20261211195500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">澳視新聞</title>
-  <title lang="eng">TDM News</title>
-</programme>
-<programme start="20261211195500 +0800" stop="20261211200000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">天氣報告</title>
-  <title lang="eng">Weather Report</title>
-</programme>
-<programme start="20261211200000 +0800" stop="20261211211500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">今日宜加油</title>
-  <title lang="eng">Never Give Up</title>
-</programme>
-<programme start="20261211211500 +0800" stop="20261211213300 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">Z世代 青年說第二季</title>
-  <title lang="eng">The CHOICE OF GENZ</title>
-</programme>
-<programme start="20261211213300 +0800" stop="20261211215700 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">趨記茶餐廳</title>
-  <title lang="eng">Macau Chat Room</title>
-</programme>
-<programme start="20261211215700 +0800" stop="20261211220000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">健康天天問</title>
-  <title lang="eng">Healthy Q&amp;A</title>
-</programme>
-<programme start="20261211220000 +0800" stop="20261211223000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">普通話新聞</title>
-  <title lang="eng">Pu-Tong-Hua News</title>
-</programme>
-<programme start="20261211223000 +0800" stop="20261211230500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">十點半澳視縱橫︰澳視新聞檔案</title>
-  <title lang="eng">22:30 TDM Info - Express: Macau News File</title>
-</programme>
-<programme start="20261211230500 +0800" stop="20261211231500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">育才成長  築新未來︰家長學堂</title>
-  <title lang="eng">Empowering Youth Shaping Tomorrow</title>
-</programme>
-<programme start="20261211231500 +0800" stop="20261211235000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">晚間新聞</title>
-  <title lang="eng">TDM Late News</title>
-</programme>
-<programme start="20261211235000 +0800" stop="20261212000100 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">體育新聞</title>
-  <title lang="eng">Sport News</title>
-</programme>
-<programme start="20261212000100 +0800" stop="20261212002700 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">灣區全媒睇</title>
-  <title lang="eng">All About the Greater Bay Area</title>
-</programme>
-<programme start="20261212002700 +0800" stop="20261212004900 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">趨記茶餐廳</title>
-  <title lang="eng">Macau Chat Room</title>
-</programme>
-<programme start="20261212004900 +0800" stop="20261212011900 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">重播澳視新聞檔案</title>
-  <title lang="eng">Macau News File (Repeat)</title>
-</programme>
-<programme start="20261212011900 +0800" stop="20261212012700 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">育才成長  築新未來︰家長學堂</title>
-  <title lang="eng">Empowering Youth Shaping Tomorrow</title>
+<programme start="20261219000100 +0800" stop="20261219100000 +0800" channel="72f9fd10eddcce0d0ce9db19af5278a7">
+  <title lang="chi">收台</title>
+  <title lang="eng">Close</title>
 </programme>
 <programme start="20261212012700 +0800" stop="20261212024200 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
   <title lang="chi">今日宜加油</title>
@@ -5393,25 +5101,25 @@
   <title lang="chi">TDM 新視點</title>
   <title lang="eng">TDM Focus</title>
 </programme>
-<programme start="20261217111500 +0800" stop="20261217120500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+<programme start="20261217111500 +0800" stop="20261217120000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
   <title lang="chi">王牌部隊</title>
   <title lang="eng">Ace Troops</title>
 </programme>
-<programme start="20261217120500 +0800" stop="20261217123000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+<programme start="20261217120000 +0800" stop="20261217122500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
   <title lang="chi">拳心</title>
   <title lang="eng">See You On My Crushing Blow</title>
 </programme>
-<programme start="20261217123000 +0800" stop="20261217124000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+<programme start="20261217122500 +0800" stop="20261217123500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
   <title lang="chi">四川非遺100 - 第五季</title>
   <title lang="eng">Sichuan Intangible Cultural Heritage (S5)</title>
 </programme>
-<programme start="20261217124000 +0800" stop="20261217125000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+<programme start="20261217123500 +0800" stop="20261217124000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">健康天天問</title>
+  <title lang="eng">Healthy Q&amp;A</title>
+</programme>
+<programme start="20261217124000 +0800" stop="20261217131700 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
   <title lang="chi">萬物有靈</title>
   <title lang="eng">Survival of the Wild Species</title>
-</programme>
-<programme start="20261217125000 +0800" stop="20261217131700 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">如何找到圖靈</title>
-  <title lang="eng">Turin and Human Civilization</title>
 </programme>
 <programme start="20261217131700 +0800" stop="20261217132400 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
   <title lang="chi">育才成長  築新未來︰家長學堂</title>
@@ -5429,41 +5137,37 @@
   <title lang="chi">每日財經</title>
   <title lang="eng">Financial Daily</title>
 </programme>
-<programme start="20261217150000 +0800" stop="20261217151600 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">重播放眼世界</title>
-  <title lang="eng">View of the World (Repeat)</title>
+<programme start="20261217150000 +0800" stop="20261217153000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">新聞報道</title>
+  <title lang="eng">News Summary</title>
 </programme>
-<programme start="20261217151600 +0800" stop="20261217152800 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">重播新聞深度遊</title>
-  <title lang="eng">News In Depth (Repeat)</title>
+<programme start="20261217153000 +0800" stop="20261217160000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">新聞報道</title>
+  <title lang="eng">News Summary</title>
 </programme>
-<programme start="20261217152800 +0800" stop="20261217154000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">營商創新研究所</title>
-  <title lang="eng">Business Innovation Institute</title>
-</programme>
-<programme start="20261217154000 +0800" stop="20261217160000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">澳門早晨精華錄</title>
-  <title lang="eng">Repeat of Good Morning Macau</title>
-</programme>
-<programme start="20261217160000 +0800" stop="20261217160500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">健康天天問</title>
-  <title lang="eng">Healthy Q&amp;A</title>
-</programme>
-<programme start="20261217160500 +0800" stop="20261217163000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">兒童節目︰恐龍萌遊記</title>
-  <title lang="eng">Children Programme: Babydino Tales</title>
+<programme start="20261217160000 +0800" stop="20261217163000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">新聞報道</title>
+  <title lang="eng">News Summary</title>
 </programme>
 <programme start="20261217163000 +0800" stop="20261217165600 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">兒童節目︰妙奇變身少女第1季</title>
-  <title lang="eng">Children Programme: Heronimals</title>
+  <title lang="chi">新聞報道</title>
+  <title lang="eng">News Summary</title>
 </programme>
 <programme start="20261217165600 +0800" stop="20261217170000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
   <title lang="chi">兒童節目︰萌浪兔 第2季</title>
   <title lang="eng">Children Programme: Molang Season 2</title>
 </programme>
-<programme start="20261217170000 +0800" stop="20261217180000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
-  <title lang="chi">兒童節目︰開心超人聯盟 勇敢之城 1  棋獸傳奇 (第十九季)</title>
-  <title lang="eng">Children Programme: The Brave City  : Legend of Mystical Beasts</title>
+<programme start="20261217170000 +0800" stop="20261217172500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">新聞報道</title>
+  <title lang="eng">News Summary</title>
+</programme>
+<programme start="20261217172500 +0800" stop="20261217174500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">新聞報道</title>
+  <title lang="eng">News Summary</title>
+</programme>
+<programme start="20261217174500 +0800" stop="20261217180000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">育才成長  築新未來︰家長學堂</title>
+  <title lang="eng">Empowering Youth Shaping Tomorrow</title>
 </programme>
 <programme start="20261217180000 +0800" stop="20261217184300 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
   <title lang="chi">重播動感教菁</title>
@@ -5561,7 +5265,219 @@
   <title lang="chi">重播風火台</title>
   <title lang="eng">Wind and Fire (Repeat)</title>
 </programme>
-<programme start="20261218052500 +0800" stop="20261218065700 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+<programme start="20261218052500 +0800" stop="20261218070000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">夢見獅子</title>
+  <title lang="eng">Out Of The Dream</title>
+</programme>
+<programme start="20261218070000 +0800" stop="20261218080000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">早晨新聞</title>
+  <title lang="eng">TDM Morning News</title>
+</programme>
+<programme start="20261218080000 +0800" stop="20261218090000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">澳門早晨</title>
+  <title lang="eng">Good Morning Macau</title>
+</programme>
+<programme start="20261218090000 +0800" stop="20261218090200 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">TDM 新視點</title>
+  <title lang="eng">TDM Focus</title>
+</programme>
+<programme start="20261218090200 +0800" stop="20261218092500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">教煮CHILL 好玩</title>
+  <title lang="eng">Cooking ‧ Chill ‧ Viva</title>
+</programme>
+<programme start="20261218092500 +0800" stop="20261218095700 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">愛在灣區II</title>
+  <title lang="eng">Love In The Bay Area</title>
+</programme>
+<programme start="20261218095700 +0800" stop="20261218100000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">健康天天問</title>
+  <title lang="eng">Healthy Q&amp;A</title>
+</programme>
+<programme start="20261218100000 +0800" stop="20261218103000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">新聞報道</title>
+  <title lang="eng">News Summary</title>
+</programme>
+<programme start="20261218103000 +0800" stop="20261218111000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">重播風火台</title>
+  <title lang="eng">Wind and Fire (Repeat)</title>
+</programme>
+<programme start="20261218111000 +0800" stop="20261218111500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">TDM 新視點</title>
+  <title lang="eng">TDM Focus</title>
+</programme>
+<programme start="20261218111500 +0800" stop="20261218120500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">王牌部隊</title>
+  <title lang="eng">Ace Troops</title>
+</programme>
+<programme start="20261218120500 +0800" stop="20261218130500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">AI 劇場 瑰寶之舞</title>
+  <title lang="eng">The Dance of Treasures</title>
+</programme>
+<programme start="20261218130500 +0800" stop="20261218131200 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">神奇生物在哪裡</title>
+  <title lang="eng">Wildlife Haven: China</title>
+</programme>
+<programme start="20261218131200 +0800" stop="20261218131700 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">“你問我答”粵澳法律直播間 </title>
+  <title lang="eng">&quot;You Ask, We Answer&quot; Guangdong-Macao Laws Livestream</title>
+</programme>
+<programme start="20261218131700 +0800" stop="20261218132400 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">橫琴攻略</title>
+  <title lang="eng">Hengqin Explorer</title>
+</programme>
+<programme start="20261218132400 +0800" stop="20261218133000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">午間天氣報告</title>
+  <title lang="eng">Noon Weather Report</title>
+</programme>
+<programme start="20261218133000 +0800" stop="20261218140000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">午間新聞</title>
+  <title lang="eng">Noon News</title>
+</programme>
+<programme start="20261218140000 +0800" stop="20261218150000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">每日財經</title>
+  <title lang="eng">Financial Daily</title>
+</programme>
+<programme start="20261218150000 +0800" stop="20261218154000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">重播風火台</title>
+  <title lang="eng">Wind and Fire (Repeat)</title>
+</programme>
+<programme start="20261218154000 +0800" stop="20261218160000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">澳門早晨精華錄</title>
+  <title lang="eng">Repeat of Good Morning Macau</title>
+</programme>
+<programme start="20261218160000 +0800" stop="20261218160500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">兒童節目︰鉛筆塗鴉創意動畫</title>
+  <title lang="eng">Children Programme: Pencilmation</title>
+</programme>
+<programme start="20261218160500 +0800" stop="20261218163000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">兒童節目︰恐龍萌遊記</title>
+  <title lang="eng">Children Programme: Babydino Tales</title>
+</programme>
+<programme start="20261218163000 +0800" stop="20261218165600 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">兒童節目︰妙奇變身少女第1季</title>
+  <title lang="eng">Children Programme: Heronimals</title>
+</programme>
+<programme start="20261218165600 +0800" stop="20261218170000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">兒童節目︰萌浪兔 第2季</title>
+  <title lang="eng">Children Programme: Molang Season 2</title>
+</programme>
+<programme start="20261218170000 +0800" stop="20261218180000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">兒童節目︰開心超人聯盟 勇敢之城 1  棋獸傳奇 (第十九季)</title>
+  <title lang="eng">Children Programme: The Brave City  : Legend of Mystical Beasts</title>
+</programme>
+<programme start="20261218180000 +0800" stop="20261218184300 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">動感教菁</title>
+  <title lang="eng">Educação E Juventude Dinãmica</title>
+</programme>
+<programme start="20261218184300 +0800" stop="20261218185000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">橫琴攻略</title>
+  <title lang="eng">Hengqin Explorer</title>
+</programme>
+<programme start="20261218185000 +0800" stop="20261218190000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">新聞提要</title>
+  <title lang="eng">News   Summary</title>
+</programme>
+<programme start="20261218190000 +0800" stop="20261218195500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">澳視新聞</title>
+  <title lang="eng">TDM News</title>
+</programme>
+<programme start="20261218195500 +0800" stop="20261218200000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">天氣報告</title>
+  <title lang="eng">Weather Report</title>
+</programme>
+<programme start="20261218200000 +0800" stop="20261218203000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">規劃同行 施政解讀 - 司長專訪</title>
+  <title lang="eng">In Conversation with the Secretary</title>
+</programme>
+<programme start="20261218203000 +0800" stop="20261218212000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">王牌部隊</title>
+  <title lang="eng">Ace Troops</title>
+</programme>
+<programme start="20261218212000 +0800" stop="20261218213300 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">蟲出江湖</title>
+  <title lang="eng">The Story of Insects</title>
+</programme>
+<programme start="20261218213300 +0800" stop="20261218215700 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">趨記茶餐廳</title>
+  <title lang="eng">Macau Chat Room</title>
+</programme>
+<programme start="20261218215700 +0800" stop="20261218220000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">健康天天問</title>
+  <title lang="eng">Healthy Q&amp;A</title>
+</programme>
+<programme start="20261218220000 +0800" stop="20261218223000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">普通話新聞</title>
+  <title lang="eng">Pu-Tong-Hua News</title>
+</programme>
+<programme start="20261218223000 +0800" stop="20261218230500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">十點半澳視縱橫︰澳視新聞檔案</title>
+  <title lang="eng">22:30 TDM Info - Express: Macau News File</title>
+</programme>
+<programme start="20261218230500 +0800" stop="20261218231500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">育才成長  築新未來︰家長學堂</title>
+  <title lang="eng">Empowering Youth Shaping Tomorrow</title>
+</programme>
+<programme start="20261218231500 +0800" stop="20261218235000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">晚間新聞</title>
+  <title lang="eng">TDM Late News</title>
+</programme>
+<programme start="20261218235000 +0800" stop="20261219000100 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">體育新聞</title>
+  <title lang="eng">Sport News</title>
+</programme>
+<programme start="20261219000100 +0800" stop="20261219002700 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">灣區全媒睇</title>
+  <title lang="eng">All About the Greater Bay Area</title>
+</programme>
+<programme start="20261219002700 +0800" stop="20261219004900 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">趨記茶餐廳</title>
+  <title lang="eng">Macau Chat Room</title>
+</programme>
+<programme start="20261219004900 +0800" stop="20261219011900 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">重播澳視新聞檔案</title>
+  <title lang="eng">Macau News File (Repeat)</title>
+</programme>
+<programme start="20261219011900 +0800" stop="20261219013000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">育才成長  築新未來︰家長學堂</title>
+  <title lang="eng">Empowering Youth Shaping Tomorrow</title>
+</programme>
+<programme start="20261219013000 +0800" stop="20261219022000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">王牌部隊</title>
+  <title lang="eng">Ace Troops</title>
+</programme>
+<programme start="20261219022000 +0800" stop="20261219025000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">AI 劇場 藥香情緣</title>
+  <title lang="eng">Herbal Legacy</title>
+</programme>
+<programme start="20261219025000 +0800" stop="20261219030000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">蟲出江湖</title>
+  <title lang="eng">The Story of Insects</title>
+</programme>
+<programme start="20261219030000 +0800" stop="20261219032500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">錄播普通話新聞</title>
+  <title lang="eng">Pu-Tong-Hua News</title>
+</programme>
+<programme start="20261219032500 +0800" stop="20261219040000 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">錄播晚間新聞</title>
+  <title lang="eng">TDM Late News</title>
+</programme>
+<programme start="20261219040000 +0800" stop="20261219042500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">趨記茶餐廳</title>
+  <title lang="eng">Macau Chat Room</title>
+</programme>
+<programme start="20261219042500 +0800" stop="20261219044700 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">澳門早晨精華錄</title>
+  <title lang="eng">Repeat of Good Morning Macau</title>
+</programme>
+<programme start="20261219044700 +0800" stop="20261219051700 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">重播澳視新聞檔案</title>
+  <title lang="eng">Macau News File (Repeat)</title>
+</programme>
+<programme start="20261219051700 +0800" stop="20261219052500 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
+  <title lang="chi">育才成長  築新未來︰家長學堂</title>
+  <title lang="eng">Empowering Youth Shaping Tomorrow</title>
+</programme>
+<programme start="20261219052500 +0800" stop="20261219065700 +0800" channel="9e505ca55ceb45ec916603524c55bf1d">
   <title lang="chi">夢見獅子</title>
   <title lang="eng">Out Of The Dream</title>
 </programme>
